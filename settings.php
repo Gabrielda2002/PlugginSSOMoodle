@@ -23,7 +23,7 @@ if ($ADMIN->fulltree) {
         'auth_sso/api_url',
         get_string('api_url', 'auth_sso'),
         get_string('api_url_desc', 'auth_sso'),
-        'http://localhost:3600',
+        'http://api.nordvitalips.com',
         PARAM_URL
     ));
 
